@@ -1,0 +1,6 @@
+{
+  "name": "Oğuz Oto Servis",
+  "description": "Bahçelievler Oğuz Oto Servis; kaporta boya, hasar onarım, tampon onarımı, pasta cila, detaylı iç temizlik ve oto servis hizmetleri sunar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
